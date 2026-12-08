@@ -32,7 +32,7 @@ Edit the introduction, tool list, or contact address in `README.md`. The custom 
 
 Keep the stack in three short sections: **Languages & tools** (including Figma), **Databases** (SQLite, PostgreSQL, MySQL), and **Currently learning** (Spring Boot, NestJS, Next.js). The learning section describes the current focus, not proficiency.
 
-The recent-project section features 3Next Spring as a personal learning project and Smart E-Mobility Hub / SiVi as team projects with scoped contributions. Keep project-wide functionality separate from personal ownership. Smart E-Mobility Hub has no public source link because its repository was not publicly accessible at the December 8, 2026 review. Add a link only after verifying public access. Food Order API and ScreenLingo remain as earlier work. Check source, commit history, and public links before refreshing these descriptions; do not infer deployment or test results from configuration alone.
+The recent-project section features 3Next Spring as a personal learning project and 3Next and SiVi as team projects. Credit specific contributions on team projects. Food Order API and ScreenLingo appear under earlier work. Check source, commit history, and public links before refreshing these descriptions.
 
 Open the individual SVG files in a browser to check the animations, then check the README on GitHub for its final spacing. Reduced-motion preferences disable the custom banner, greeting, and footer animations in supporting browsers.
 

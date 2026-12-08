@@ -20,15 +20,15 @@
   Vietnamese task capture and Top 3 suggestions, with transactional confirmation and safe retries.<br />
   <sub>Java · Spring Boot · PostgreSQL · Flyway · Docker</sub><br />
   <a href="https://github.com/Smokiestfox/3next-spring">Source &amp; local demo</a> ·
-  <a href="https://github.com/Smokiestfox/3next-spring/tree/main/src/test/java/vn/smokiestfox/next3">Tests</a> ·
-  <a href="https://github.com/L01-ShowMeProduct/3next">Original 3Next team project</a>
+  <a href="https://github.com/Smokiestfox/3next-spring/tree/main/src/test/java/vn/smokiestfox/next3">Tests</a>
 </p>
 
 <p align="center">
-  <strong>Smart E-Mobility Hub</strong> · Team project<br />
-  Shared EV booking and charging coordination.<br />
-  My focus: charging requests, smart charging, and interface preferences.<br />
-  <sub>NestJS · React · TypeScript · SQLite</sub>
+  <strong>3Next</strong> · Team project<br />
+  A mobile app that turns quick notes into tasks and suggests what to do next.<br />
+  I worked on the NestJS API, Vietnamese task and deadline parsing, and the product landing page.<br />
+  <sub>Flutter · NestJS · TypeScript</sub><br />
+  <a href="https://github.com/L01-ShowMeProduct/3next">Team repository</a>
 </p>
 
 <p align="center">
