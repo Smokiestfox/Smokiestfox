@@ -8,19 +8,42 @@
 
 <p align="center">
   Aspiring <strong>Backend Developer</strong>, interested in practical software ideas.<br />
-  Currently building a restaurant ordering API with NestJS and PostgreSQL.
+  Learning by building with Java, Spring Boot, TypeScript, and relational databases.
 </p>
 
 <br />
 
-<h3 align="center">Building in practice</h3>
+<h3 align="center">Recent projects</h3>
 
 <p align="center">
-  <strong>Food Order System</strong><br />
-  A restaurant ordering application with a NestJS API and PostgreSQL.<br />
-  <a href="https://github.com/Smokiestfox/food-order-system-backend">Backend</a> ·
-  <a href="https://github.com/Smokiestfox/food-order-system-frontend">Frontend</a> ·
-  <a href="https://github.com/Smokiestfox/food-order-system-backend/blob/main/docs/ARCHITECTURE.md">Architecture &amp; ERD</a>
+  <strong>3Next Spring</strong> · Personal learning project<br />
+  Vietnamese task capture and Top 3 suggestions, with transactional confirmation and safe retries.<br />
+  <sub>Java · Spring Boot · PostgreSQL · Flyway · Docker</sub><br />
+  <a href="https://github.com/Smokiestfox/3next-spring">Source &amp; local demo</a> ·
+  <a href="https://github.com/Smokiestfox/3next-spring/tree/main/src/test/java/vn/smokiestfox/next3">Tests</a> ·
+  <a href="https://github.com/L01-ShowMeProduct/3next">Original 3Next team project</a>
+</p>
+
+<p align="center">
+  <strong>Smart E-Mobility Hub</strong> · Team project<br />
+  Shared EV booking and charging coordination.<br />
+  My focus: charging requests, smart charging, and interface preferences.<br />
+  <sub>NestJS · React · TypeScript · SQLite</sub>
+</p>
+
+<p align="center">
+  <strong>SiVi</strong> · Team project<br />
+  A student community for finding roommates and reviewing local places.<br />
+  My contributions include authentication, post/image workflows, and responsive forum UI.<br />
+  <sub>Next.js · TypeScript · PostgreSQL · Drizzle ORM</sub><br />
+  <a href="https://github.com/Smokiestfox/sivi-app">Source</a>
+</p>
+
+<p align="center">
+  <sub>Earlier work:
+    <a href="https://github.com/Smokiestfox/food-order-system-backend">Food Order API</a> ·
+    <a href="https://github.com/Smokiestfox/screenlingo-android">ScreenLingo</a>
+  </sub>
 </p>
 
 <br />
@@ -57,12 +80,12 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nestjs,nextjs&amp;theme=dark&amp;perline=2" alt="Currently learning NestJS and Next.js" />
+    <img src="https://skillicons.dev/icons?i=spring,nestjs,nextjs&amp;theme=dark&amp;perline=3" alt="Currently learning Spring Boot, NestJS, and Next.js" />
   </a>
 </p>
 
 <p align="center">
-  <sub>NestJS · Next.js</sub>
+  <sub>Spring Boot · NestJS · Next.js</sub>
 </p>
 
 <br />
